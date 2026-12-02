@@ -1,0 +1,21 @@
+{
+  "name": "neural-circuit-breaker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": ".foundry/bin/forge build",
+    "test": ".foundry/bin/forge test -vv",
+    "demo": "node scripts/demo.mjs",
+    "demo:live": "DEMO_KEEP_ALIVE=1 node scripts/demo.mjs",
+    "inspect": "node scripts/inspect.mjs",
+    "check:evidence": "node scripts/check-evidence.mjs",
+    "train": "python3 scripts/model.py train",
+    "preflight": "node scripts/preflight.mjs",
+    "deploy:testnet": "node scripts/testnet.mjs deploy",
+    "demo:testnet": "node scripts/testnet.mjs demo"
+  },
+  "dependencies": {
+    "ethers": "6.17.0"
+  }
+}

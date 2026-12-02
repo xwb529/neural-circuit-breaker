@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-11-17T22:45:46.185Z",
+  "network": "PUBLIC TESTNET",
+  "status": "BLOCKED_UNFUNDED",
+  "wallet": "0x589fb8DB3baf86eadf0A6721090404AD848196B7",
+  "baseSepoliaWei": "0",
+  "lasnaWei": "0",
+  "broadcastTransactions": [],
+  "reason": "Need at least 0.002 Base Sepolia test ETH and 3 lREACT. No deployment broadcast. Obtain only free test tokens; never buy or send real assets."
+}

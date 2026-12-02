@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-11-18T17:55:22.740Z",
+  "mode": "TESTNET PREFLIGHT — no private key or raw signed transaction in report",
+  "wallet": "0x589fb8DB3baf86eadf0A6721090404AD848196B7",
+  "checks": [
+    {
+      "name": "Lasna",
+      "url": "https://lasna-rpc.rnk.dev/",
+      "chainId": 5318007,
+      "balanceWei": "1014835588000000000",
+      "systemCodeHexLength": 480
+    },
+    {
+      "name": "Base Sepolia",
+      "url": "https://sepolia.base.org",
+      "chainId": 84532,
+      "balanceWei": "17940888130995444",
+      "systemCodeHexLength": null
+    },
+    {
+      "name": "Ethereum Sepolia",
+      "url": "https://ethereum-sepolia-rpc.publicnode.com",
+      "chainId": 11155111,
+      "balanceWei": "0",
+      "systemCodeHexLength": null
+    },
+    {
+      "url": "https://faucet.reactive.network/",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://docs.base.org/base-chain/tools/network-faucets",
+      "status": 200,
+      "finalUrl": "https://docs.base.org/get-started/get-funds",
+      "note": "Read-only access; not a claim of receiving tokens."
+    }
+  ],
+  "faucet": {
+    "ethereumSepolia": "0x9b9BB25f1A81078C544C829c5EB7822d747Cf434",
+    "baseSepolia": "0x2afaFD298b23b62760711756088F75B7409f5967",
+    "requires": "Sepolia test ETH; request(address) is payable. No real assets or paid faucet permitted."
+  },
+  "deployment": "Not attempted: requires funded wallet and reachable verified testnet RPC. See checks."
+}

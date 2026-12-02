@@ -1,0 +1,243 @@
+{
+  "mode": "LOCAL ANVIL SIMULATION — NOT LASNA OR PUBLIC TESTNET",
+  "startedAt": "2026-11-17T23:00:20.786Z",
+  "chains": {
+    "origin": 84532,
+    "reactive": 5318007,
+    "destination": 1301
+  },
+  "contracts": {
+    "origin": {
+      "address": "0x592bD5330eB3368CE4e6971be02B66B46981b425",
+      "tx": "0xa47a946dbbc0cc342a9b262bc57b138395a633f908b8d4a150fc9d2a04e763e8"
+    },
+    "reactive": {
+      "address": "0x09834627aF365f5050F69448A1CbDDfA7939266b",
+      "tx": "0x8112211f095999d499ac6123c1bc234a73a498b25c9df8a4060e6c200c2f6526"
+    },
+    "vault": {
+      "address": "0xb9ef7536A9B133a6B9307107D530286d6Ba205FB",
+      "tx": "0x1af84311796b07fb24dc46776eedb98154ffd1fe3e994b82e2f55fe5b4e342f9"
+    },
+    "localMockSystem": "0x8888888888888888888888888888888888888888"
+  },
+  "transactions": [
+    {
+      "label": "configure-recipient",
+      "hash": "0x908ee3c06305d2ed7de6a3af8fc7ad3ad5e134e9938119add3227b753f569d32",
+      "block": 2
+    },
+    {
+      "label": "calm:origin",
+      "hash": "0xeac8b0edf59b575eec6be093ae8a3b15e25f72b33970891d3e83b190f4e1d505",
+      "block": 2
+    },
+    {
+      "label": "calm:react",
+      "hash": "0x0900900b476db3a929a87d7a2ae758239549efee9bf705fb01ec9eddac3828fd",
+      "block": 3
+    },
+    {
+      "label": "calm:local-proxy-register",
+      "hash": "0x9cc960c5c4a6a69e122d495f23429899b5e4493b15e41a4a7bf5139e15fba87a",
+      "block": 2
+    },
+    {
+      "label": "calm:local-relay-queue",
+      "hash": "0x24298adda293de2879a953e07ae861960a9047f11d1689420bfe7adc0c8245eb",
+      "block": 3
+    },
+    {
+      "label": "calm:callback",
+      "hash": "0x34ea3e385bfbeb775d262c72c03e8f4a2fda6e0dd021f880e336703cbca3453c",
+      "block": 4
+    },
+    {
+      "label": "calm:replay-callback",
+      "hash": "0x1f69751e03a1b21aeef0d3c0f69b2e3c6c5f183c1c9606f827957bc79c42c94a",
+      "block": 5
+    },
+    {
+      "label": "calm:replay-origin",
+      "hash": "0xd6b8e5a7a42f04f3cedc85e7710dd54f225db78182271b5b3f1d68f121d91c7b",
+      "block": 4
+    },
+    {
+      "label": "shock:origin",
+      "hash": "0x7ee9a13e0284e87cf9e538d0ba150440691b337442676c90757969102f6e024c",
+      "block": 3
+    },
+    {
+      "label": "shock:react",
+      "hash": "0xadeb64d0936249d65ed668f69c31ea4d1a3720d0ba366c22770ca0d1c9629c2e",
+      "block": 5
+    },
+    {
+      "label": "shock:local-relay-queue",
+      "hash": "0x4ac806a1630331a1944b07cef182a4b5b46403b020c293f961e792b7c074876e",
+      "block": 6
+    },
+    {
+      "label": "shock:callback",
+      "hash": "0xdc0ef13366098dec841242fedeb045f2816beb84132dc9568c5c805826dd34fe",
+      "block": 7
+    },
+    {
+      "label": "shock:replay-callback",
+      "hash": "0x6ef4ff07bc5407c87175bd4f972715f273c2440f8ab870dc3f63820931d89441",
+      "block": 8
+    },
+    {
+      "label": "shock:replay-origin",
+      "hash": "0x36d9d276097a340ac15aafd1c58e08350b94f24aec48477517c48bb644d1ef8f",
+      "block": 6
+    },
+    {
+      "label": "hysteresis:origin",
+      "hash": "0x1558bbdde68d15780439013f6e3ac9fd341b9711d361b02f40fbbaf06159fa20",
+      "block": 4
+    },
+    {
+      "label": "hysteresis:react",
+      "hash": "0x4c55b59b97a9dcf58851c334dd3621c9916bf843b7a2c770e5f95b7e5c3b8ffb",
+      "block": 7
+    },
+    {
+      "label": "hysteresis:replay-origin",
+      "hash": "0x86c9ade527f82097b2fe5ea6676a651976985ab52d2bf3c19882a13d67f7fc30",
+      "block": 8
+    },
+    {
+      "label": "recovery:origin",
+      "hash": "0x52c50b9aa4a9508a4ffc1c55c33fdfb08fc185190f38a90c33a2648ae70cb927",
+      "block": 5
+    },
+    {
+      "label": "recovery:react",
+      "hash": "0x670e3315e8106d5008f561b7424d2b98d12fdbca76c2b660bf0632694421e438",
+      "block": 9
+    },
+    {
+      "label": "recovery:local-relay-queue",
+      "hash": "0x5f67923a7fff494564e52d07018755bd685559c8f3a35c978669089dee448e26",
+      "block": 9
+    },
+    {
+      "label": "recovery:callback",
+      "hash": "0xcd9366294b20977af4c0fa87f9870ebdbd2dd3087190fef9dc4e8559833a09d3",
+      "block": 10
+    },
+    {
+      "label": "recovery:replay-callback",
+      "hash": "0xd03ceea7e6a1649f162064e0d2e7229a630ef8d30c97f274275f0ae9e24c6727",
+      "block": 11
+    },
+    {
+      "label": "recovery:replay-origin",
+      "hash": "0xffd3bc7adaec152e8a373d362488c65919987785759365cf33d8287a8ca62502",
+      "block": 10
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "calm",
+      "features": [
+        0.05,
+        0.08,
+        0.05
+      ],
+      "riskBps": 78,
+      "inputHash": "0x5a866b810ac0f09d637e58755ac978318b3a4b0b549598c439b678a222f4e918",
+      "paused": false,
+      "lastSequence": "1",
+      "sourceTx": "0xeac8b0edf59b575eec6be093ae8a3b15e25f72b33970891d3e83b190f4e1d505",
+      "reactiveTx": "0x0900900b476db3a929a87d7a2ae758239549efee9bf705fb01ec9eddac3828fd",
+      "callbackTx": "0x34ea3e385bfbeb775d262c72c03e8f4a2fda6e0dd021f880e336703cbca3453c",
+      "elapsedMs": 867,
+      "callbackRequested": true
+    },
+    {
+      "name": "shock",
+      "features": [
+        0.95,
+        0.92,
+        0.9
+      ],
+      "riskBps": 9912,
+      "inputHash": "0xc2ed1919cadd077dc02408e8326fae031b049eccd4bc5e46713af5d18182d02e",
+      "paused": true,
+      "lastSequence": "2",
+      "sourceTx": "0x7ee9a13e0284e87cf9e538d0ba150440691b337442676c90757969102f6e024c",
+      "reactiveTx": "0xadeb64d0936249d65ed668f69c31ea4d1a3720d0ba366c22770ca0d1c9629c2e",
+      "callbackTx": "0xdc0ef13366098dec841242fedeb045f2816beb84132dc9568c5c805826dd34fe",
+      "elapsedMs": 743,
+      "callbackRequested": true
+    },
+    {
+      "name": "hysteresis",
+      "features": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "riskBps": 5034,
+      "inputHash": "0x2c4d11832aa8bf5e8753889c6015b0cddd3128ea9baed7406d8f7c740b8fe723",
+      "paused": true,
+      "lastSequence": "2",
+      "sourceTx": "0x1558bbdde68d15780439013f6e3ac9fd341b9711d361b02f40fbbaf06159fa20",
+      "reactiveTx": "0x4c55b59b97a9dcf58851c334dd3621c9916bf843b7a2c770e5f95b7e5c3b8ffb",
+      "callbackTx": null,
+      "elapsedMs": 382,
+      "callbackRequested": false
+    },
+    {
+      "name": "recovery",
+      "features": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "riskBps": 112,
+      "inputHash": "0xef56f9c7cf3181066bda952e0f149936a0e1975278fc55929911df6ac183eebf",
+      "paused": false,
+      "lastSequence": "4",
+      "sourceTx": "0x52c50b9aa4a9508a4ffc1c55c33fdfb08fc185190f38a90c33a2648ae70cb927",
+      "reactiveTx": "0x670e3315e8106d5008f561b7424d2b98d12fdbca76c2b660bf0632694421e438",
+      "callbackTx": "0xcd9366294b20977af4c0fa87f9870ebdbd2dd3087190fef9dc4e8559833a09d3",
+      "elapsedMs": 757,
+      "callbackRequested": true
+    }
+  ],
+  "limitations": [
+    "Three local Anvil nodes use testnet chain IDs for ABI/config parity; they are NOT those public testnets.",
+    "MockSystem plus this script stand in for Reactive monitoring, validator delivery, and destination callback proxy.",
+    "No fee accounting, validator consensus, confirmations, retries, reorgs, or production relayer guarantees are simulated.",
+    "Input features and training labels are synthetic; this does not validate a market risk model."
+  ],
+  "rpcEndpoints": [
+    "http://127.0.0.1:18545",
+    "http://127.0.0.1:18546",
+    "http://127.0.0.1:18547"
+  ],
+  "wallets": [
+    "0xEd7bA02A45817959Ed4a59f138aFFd445e656CfD",
+    "0x86b11BC140713348647Fd19D8966259060C38A9F",
+    "0x748dE8752173353a5c8B33A7E103aE91bd29Cc3d"
+  ],
+  "checks": {
+    "sourceReplayIgnored": true,
+    "callbackReplayIgnored": true,
+    "forgedReactRejected": true,
+    "directCallbackRejected": true,
+    "pausedOperationRejected": true,
+    "recoveryOperationAllowed": true,
+    "hysteresisRetainsPause": true
+  },
+  "final": {
+    "paused": false,
+    "acceptedCallbacks": "3",
+    "decisions": "3"
+  },
+  "success": true,
+  "finishedAt": "2026-11-17T23:00:24.770Z"
+}

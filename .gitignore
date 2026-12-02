@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+wallet/
+.foundry/
+out/
+cache/
+broadcast/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+tools/foundryup

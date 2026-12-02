@@ -1,0 +1,16 @@
+
+> neural-circuit-breaker@1.0.0 inspect
+> node scripts/inspect.mjs
+
+{
+  "mode": "LOCAL ANVIL SIMULATION — NOT LASNA OR PUBLIC TESTNET",
+  "sourceSequence": "4",
+  "reactiveLastSequence": "4",
+  "decisions": "3",
+  "paused": false,
+  "destinationLastSequence": "4",
+  "riskBps": 112,
+  "acceptedCallbacks": "3",
+  "operationAllowed": true,
+  "allSavedReceiptsVerified": true
+}

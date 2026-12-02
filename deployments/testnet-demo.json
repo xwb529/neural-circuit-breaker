@@ -1,0 +1,27 @@
+{
+  "mode": "PUBLIC TESTNET — no mock or manual relay",
+  "startedAt": "2026-11-18T18:03:43.794Z",
+  "scenarios": [
+    {
+      "name": "shock",
+      "riskBps": 9912,
+      "sequence": "5",
+      "sourceTx": "0xcea3d9e144ed86248eac7fbb080a1703c2c6a3272e5cfd1dc4b7e97b652f892e",
+      "reactiveTx": "0xfd22b7ee324d78b9671deff83d1734e591e26d419527d1ccbc0dfa07ddf367c0",
+      "callbackTx": "0xe4c18bae33cc3c393bbd319d8bcde7db994cd88c152ac464ff019295a366300e",
+      "paused": true,
+      "observedEndToEndMs": 3191
+    },
+    {
+      "name": "recovery",
+      "riskBps": 112,
+      "sequence": "6",
+      "sourceTx": "0xc589e5313a888e4d30c291598a6499a3f904ef9b77e7a742494da0f7537f6380",
+      "reactiveTx": "0x3d9f40972c49d7e6b45352f1f92d3d3840d91e59280ecb9e1a8d4a0fadd3313c",
+      "callbackTx": "0x37ec0ed87c0d9bbba96e1c78d066b0c3a1408080f4f9d6fd58fbadcdaf924f2b",
+      "paused": false,
+      "observedEndToEndMs": 3186
+    }
+  ],
+  "success": true
+}

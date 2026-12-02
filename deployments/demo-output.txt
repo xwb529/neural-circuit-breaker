@@ -1,0 +1,13 @@
+
+> neural-circuit-breaker@1.0.0 demo:live
+> DEMO_KEEP_ALIVE=1 node scripts/demo.mjs
+
+LOCAL ONLY: three Anvil nodes. Network monitoring and callback transport are mocked.
+AI model SHA-256: 0xfb48a5f532432e338fd88274bd52f8f08c30dd54c6464a1910e6f3c210ddff87
+Contracts: 0x592bD5330eB3368CE4e6971be02B66B46981b425 0x09834627aF365f5050F69448A1CbDDfA7939266b 0xb9ef7536A9B133a6B9307107D530286d6Ba205FB
+{"name":"calm","features":[0.05,0.08,0.05],"riskBps":78,"inputHash":"0x5a866b810ac0f09d637e58755ac978318b3a4b0b549598c439b678a222f4e918","paused":false,"lastSequence":"1","sourceTx":"0x21469fea174e04a1d92925f76f282f6485067f642430168585008010e6328435","reactiveTx":"0x25ea846f5cb02d0de68365ecb9f307600b0cc8ecaa2513e437ba5c4b13b61187","callbackTx":"0x34ea3e385bfbeb775d262c72c03e8f4a2fda6e0dd021f880e336703cbca3453c","elapsedMs":840,"callbackRequested":true}
+{"name":"shock","features":[0.95,0.92,0.9],"riskBps":9912,"inputHash":"0xc2ed1919cadd077dc02408e8326fae031b049eccd4bc5e46713af5d18182d02e","paused":true,"lastSequence":"2","sourceTx":"0x033ec3b1379c4808ee3da08bb3f8a6512dff2e8519d0a6bc4967c3efaf793bed","reactiveTx":"0x76df5a90e8eb9c673496663c0dd361b887c05991cc0fea9e5d4aee6bd1a29ffc","callbackTx":"0xdc0ef13366098dec841242fedeb045f2816beb84132dc9568c5c805826dd34fe","elapsedMs":734,"callbackRequested":true}
+{"name":"hysteresis","features":[0.5,0.5,0.5],"riskBps":5034,"inputHash":"0x2c4d11832aa8bf5e8753889c6015b0cddd3128ea9baed7406d8f7c740b8fe723","paused":true,"lastSequence":"2","sourceTx":"0x0b81cab244202dc5f87226e12403a3291bdedc7f31a79b6a2d7299a7dea8bc9c","reactiveTx":"0x9d351a875f473faa6b6e894653e37600894f40f018820000498a43e7b6700ad5","callbackTx":null,"elapsedMs":389,"callbackRequested":false}
+{"name":"recovery","features":[0.1,0.1,0.1],"riskBps":112,"inputHash":"0xef56f9c7cf3181066bda952e0f149936a0e1975278fc55929911df6ac183eebf","paused":false,"lastSequence":"4","sourceTx":"0x4778dc0c18d55e3a0ce722a81377edbbdbfb13317397b03bd60e681bef9ae938","reactiveTx":"0x689a0c6448b01275a6571079f31b3ad441eb997a22baf2d319c697983c439e83","callbackTx":"0xcd9366294b20977af4c0fa87f9870ebdbd2dd3087190fef9dc4e8559833a09d3","elapsedMs":733,"callbackRequested":true}
+PASS — local event → react → callback, high-risk pause, middle-band hold, recovery; evidence: deployments/local-demo.json
+Local nodes remain available for inspection. Run npm run inspect in another terminal. Ctrl-C stops them.

@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Reactive Omni Buildathon: Thirty Days to Find Out What One Second Buys</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preload" as="style" href="/assets/built/screen.css?v=7s751MS4JFiSwa9v">
+    <link rel="preload" as="script" href="/assets/built/source.js?v=c1AJk2LdRM_kWtEr">
+
+    <link rel="stylesheet" type="text/css" href="/assets/built/screen.css?v=7s751MS4JFiSwa9v">
+
+    <style>
+        :root {
+            --background-color: #000000
+        }
+    </style>
+
+    <script>
+        /* The script for calculating the color contrast has been taken from
+        https://gomakethings.com/dynamically-changing-the-text-color-based-on-background-color-contrast-with-vanilla-js/ */
+        var accentColor = getComputedStyle(document.documentElement).getPropertyValue('--background-color');
+        accentColor = accentColor.trim().slice(1);
+        var r = parseInt(accentColor.substr(0, 2), 16);
+        var g = parseInt(accentColor.substr(2, 2), 16);
+        var b = parseInt(accentColor.substr(4, 2), 16);
+        var yiq = ((r * 299) + (g * 587) + (b * 114)) / 1000;
+        var textColor = (yiq >= 128) ? 'dark' : 'light';
+
+        document.documentElement.className = `has-${textColor}-text`;
+    </script>
+
+    <link rel="icon" href="https://blog.reactive.network/content/images/size/w256h256/2024/04/ColorBlack_H32.png" type="image/png">
+    <link rel="canonical" href="https://blog.reactive.network/reactive-omni-buildathon-thirty-days-to-find-out-what-one-second-buys/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Blog | Reactive">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Reactive Omni Buildathon: Thirty Days to Find Out What One Second Buys">
+    <meta property="og:description" content="Reactive Omni has been live on mainnet since October 28th. Starting tomorrow, November 5th, we&#x27;re opening it up to builders: Reactive Omni Buildathon runs until December 5th, with $5,500 in prizes, paid in REACT, across three tracks. Registration and submissions run through DoraHacks.
+
+
+Short Version for Newcomers
+
+
+
+A">
+    <meta property="og:url" content="https://blog.reactive.network/reactive-omni-buildathon-thirty-days-to-find-out-what-one-second-buys/">
+    <meta property="og:image" content="https://blog.reactive.network/content/images/size/w1200/2026/11/main--1-.jpg">
+    <meta property="article:published_time" content="2026-11-04T14:42:45.000Z">
+    <meta property="article:modified_time" content="2026-11-04T14:42:45.000Z">
+    <meta property="article:tag" content="Press">
+    <meta property="article:tag" content="Bounties">
+    
+    <meta property="article:publisher" content="https://www.facebook.com/ghost">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Reactive Omni Buildathon: Thirty Days to Find Out What One Second Buys">
+    <meta name="twitter:description" content="Reactive Omni has been live on mainnet since October 28th. Starting tomorrow, November 5th, we&#x27;re opening it up to builders: Reactive Omni Buildathon runs until December 5th, with $5,500 in prizes, paid in REACT, across three tracks. Registration and submissions run through DoraHacks.
+
+
+Short Version for Newcomers
+
+
+
+A">
+    <meta name="twitter:url" content="https://blog.reactive.network/reactive-omni-buildathon-thirty-days-to-find-out-what-one-second-buys/">
+    <meta name="twitter:image" content="https://blog.reactive.network/content/images/size/w1200/2026/11/main--1-.jpg">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Reactive Network">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Press, Bounties">
+    <meta name="twitter:site" content="@ghost">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Blog | Reactive",
+        "url": "https://blog.reactive.network/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://blog.reactive.network/content/images/2024/04/Reactive_blog_logo.svg",
+            "width": 236,
+            "height": 32
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Reactive Network",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://blog.reactive.network/content/images/2025/08/Symbol_ColorBlack_H32--1--1.png",
+            "width": 320,
+            "height": 320
+        },
+        "url": "https://blog.reactive.network/author/dave/",
+        "sameAs": []
+    },
+    "headline": "Reactive Omni Buildathon: Thirty Days to Find Out What One Second Buys",
+    "url": "https://blog.reactive.network/reactive-omni-buildathon-thirty-days-to-find-out-what-one-second-buys/",
+    "datePublished": "2026-11-04T14:42:45.000Z",
+    "dateModified": "2026-11-04T14:42:45.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://blog.reactive.network/content/images/size/w1200/2026/11/main--1-.jpg",
+        "width": 1200,
+        "height": 675
+    },
+    "keywords": "Press, Bounties",
+    "description": "Reactive Omni has been live on mainnet since October 28th. Starting tomorrow, November 5th, we're opening it up to builders: Reactive Omni Buildathon runs until December 5th, with $5,500 in prizes, paid in REACT, across three tracks. Registration and submissions run through DoraHacks.\n\n\nShort Version for Newcomers\n\n\n\nA reactive contract is an \"if this happens there, do that here\" rule that lives on-chain. It watches for events on other blockchains, like a price moving or a deposit landing, and r",
+    "mainEntityOfPage": "https://blog.reactive.network/reactive-omni-buildathon-thirty-days-to-find-out-what-one-second-buys/"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.73">
+    <link rel="alternate" type="application/rss+xml" title="Blog | Reactive" href="https://blog.reactive.network/rss/">
+    
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="0b34357ab90bb47c8283facdac" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://blog.reactive.network/" data-locale="en" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/ghost/announcement-bar@~1.1/umd/announcement-bar.min.js" data-announcement-bar="https://blog.reactive.network/" data-api-url="https://blog.reactive.network/members/api/announcement/" crossorigin="anonymous"></script>
+    <link href="https://blog.reactive.network/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=ShRHxgy4po8zN-Wf"></script><style>:root {--ghost-accent-color: #2756FC;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=WwnU9jw5ancNC8Gc">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P4317K73C9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-P4317K73C9');
+</script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/prism.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/plugins/autoloader/prism-autoloader.min.js" defer></script>
+<!--<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-funky.min.css">-->
+<link rel="stylesheet" href="https://storage.googleapis.com/reactive-files/reactive_prism_dark.css">
+
+</head>
+<body class="post-template tag-press tag-bounties has-sans-title has-sans-body">
+
+<div class="gh-viewport">
+    
+    <header id="gh-navigation" class="gh-navigation is-left-logo gh-outer">
+    <div class="gh-navigation-inner gh-inner">
+
+        <div class="gh-navigation-brand">
+            <a class="gh-navigation-logo is-title" href="https://blog.reactive.network">
+                    <img src="https://blog.reactive.network/content/images/2024/04/Reactive_blog_logo.svg" alt="Blog | Reactive">
+            </a>
+            <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>            <button class="gh-burger gh-icon-button" aria-label="Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></svg>                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg>            </button>
+        </div>
+
+        <nav class="gh-navigation-menu">
+            <ul class="nav">
+    <li class="nav-docs"><a href="https://dev.reactive.network/">Docs</a></li>
+    <li class="nav-website"><a href="https://reactive.network/">Website</a></li>
+    <li class="nav-reactive-scan"><a href="https://reactscan.net/">Reactive Scan</a></li>
+    <li class="nav-vision"><a href="https://blog.reactive.network/tag/vision/">Vision</a></li>
+    <li class="nav-developers"><a href="https://blog.reactive.network/tag/developers/">Developers</a></li>
+    <li class="nav-fundamentals"><a href="https://blog.reactive.network/tag/fundamentals/">Fundamentals</a></li>
+    <li class="nav-press"><a href="https://blog.reactive.network/tag/press/">Press</a></li>
+</ul>
+
+        </nav>
+
+        <div class="gh-navigation-actions">
+                    <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>        </div>
+
+    </div>
+</header>
+
+    
+
+<main class="gh-main">
+
+    <article class="gh-article post tag-press tag-bounties">
+
+        <header class="gh-article-header gh-canvas">
+
+                <a class="gh-article-tag" href="https://blog.reactive.network/tag/press/">Press</a>
+            <h1 class="gh-article-title is-title">Reactive Omni Buildathon: Thirty Days to Find Out What One Second Buys</h1>
+
+            <div class="gh-article-meta">
+                <div class="gh-article-author-image">
+                            <a href="/author/dave/">
+                                <img class="author-profile-image" src="/content/images/size/w160/2025/08/Symbol_ColorBlack_H32--1--1.png" alt="Reactive Network" />
+                            </a>
+                </div>
+                <div class="gh-article-meta-wrapper">
+                    <h4 class="gh-article-author-name"><a href="/author/dave/">Reactive Network</a></h4>
+                    <div class="gh-article-meta-content">
+                        <time class="gh-article-meta-date" datetime="2026-11-04">Nov 4, 2026</time>
+                            <span class="gh-article-meta-length"><span class="bull">—</span> 4 min read</span>
+                    </div>
+                </div>
+            </div>
+
+                <figure class="gh-article-image">
+        <img
+            srcset="/content/images/size/w320/2026/11/main--1-.jpg 320w,
+                    /content/images/size/w600/2026/11/main--1-.jpg 600w,
+                    /content/images/size/w960/2026/11/main--1-.jpg 960w,
+                    /content/images/size/w1200/2026/11/main--1-.jpg 1200w,
+                    /content/images/size/w2000/2026/11/main--1-.jpg 2000w"
+            src="/content/images/size/w1200/2026/11/main--1-.jpg"
+            alt="Reactive Omni Buildathon: Thirty Days to Find Out What One Second Buys"
+        >
+    </figure>
+
+        </header>
+
+        <section class="gh-content gh-canvas is-body">
+            <p>Reactive Omni has been live on mainnet since October 28th. Starting tomorrow, November 5th, we're opening it up to builders: Reactive Omni Buildathon runs until <strong>December 5th</strong>, with <strong>$5,500 in prizes, paid in REACT</strong>, across three tracks. Registration and submissions run through<a href="https://dorahacks.io/hackathon/reactive-omni-buildathon?ref=blog.reactive.network"> <u>DoraHacks</u></a>.</p><h2 id="short-version-for-newcomers">Short Version for Newcomers</h2><p></p><p>A reactive contract is an "if this happens there, do that here" rule that lives on-chain. It watches for events on other blockchains, like a price moving or a deposit landing, and responds by sending a transaction wherever it's needed. Nobody has to keep a bot running to watch for the event.</p><p>Omni is the new version of Reactive Network. It's faster, and the buildathon is about seeing what that speed makes possible. You can join whether you write Solidity daily or have never deployed a contract.</p><h1 id="why-speed-changes-the-menu">Why Speed Changes the Menu</h1><p></p><p>On the previous version of Reactive Network, blocks came every <strong>~7 seconds</strong>. For a lot of automation that was fine, since a rebalancing rule or a notification doesn't care about a few seconds. But it ruled out anything where a few seconds decide the outcome, like catching a price gap before it closes.</p><p>Reactive Omni runs on <strong>CometBFT consensus</strong>, with <strong>~1s blocks</strong> and <strong>instant finality</strong>. Once a block is committed, it's final, with no waiting for confirmations to pile up. We covered why we chose that path in<a href="https://blog.reactive.network/finality-wars-counting-validators-counts-wrong/"> <u>Finality Wars</u></a>. Now we want to see what builders do with it.</p><p>Some ideas that didn't fit in seven seconds should fit in one. Which ones? That's what the next month is for.</p><h1 id="three-tracks">Three Tracks</h1><p></p><h2 id="every-second-counts">Every Second Counts</h2><p></p><p>This track is for DeFi where reaction time matters, built on <strong>Unichain Sepolia</strong>, <strong>Base Sepolia</strong>, or both, with Reactive's Lasna testnet in the middle. Both chains are fast: Unichain Sepolia produces <strong>1s blocks</strong>, and Base Sepolia, since its Denim upgrade, produces <strong>200ms blocks</strong>. Every loop runs from an event, through Reactive, to a callback, and the full loop is what users feel.</p><p>Think arbitrage on price gaps between pools, stop-loss and take-profit orders for DEX positions, vaults that rebalance as conditions shift, or withdrawal queues that settle the moment they can. The strongest entries will show their latency numbers measured across the full loop, not just one leg of it.</p><h2 id="set-it-and-forget-it">Set It and Forget It</h2><p></p><p>This track is for personal automations anyone can build, on any chain Reactive supports. AI coding tools have made it realistic for people who've never written a contract to build one that does something useful for them. Think of a portfolio tracker, an alert when a liquidity position hits a price, or custom rebalancing rules.</p><p>Speed matters less here than usefulness. The question to ask is simple: is this something you'd actually leave running?</p><h2 id="reactive-meets-ai">Reactive Meets AI</h2><p></p><p>This track is deliberately open. Bring a neural network into the loop and show us how it works alongside Reactive. A model could decide what a reactive contract does next, interpret the events it picks up, or be triggered by them.</p><p>There's one rule: the AI has to be part of the running system, not just the tool you used to write the code. Projects where AI only helped you build belong in <strong>Set It and Forget It</strong>.</p><p>We don't know yet what the most interesting combination of event-driven contracts and models looks like. Maybe you do.</p><h1 id="prizes">Prizes</h1><p></p><p>Prizes are denominated in USD and paid in REACT.</p><ul><li><strong>Every Second Counts:</strong> $2,000 for the first place, $250 for the runner-up</li><li><strong>Set It and Forget It:</strong> $2,000 for the first place, $250 for the runner-up</li><li><strong>Reactive Meets AI:</strong> $1,000 for first place</li></ul><h1 id="how-judging-works">How Judging Works</h1><p></p><p>Every entry is scored from 1 to 5 on four equally weighted criteria:</p><ul><li><strong>Execution:</strong> Does it run? We want to see the reactive transactions and the callbacks they trigger on-chain. Entries without them aren't scored further.</li><li><strong>Integration:</strong> Does the reactive contract do real work, or is it bolted on?</li><li><strong>Usefulness:</strong> Does it solve a problem real users have?</li><li><strong>Craft:</strong> Readable code, a working demo, and documentation someone else could follow.</li></ul><p>Entries are judged by Reactive team. We'll announce any guest judges on the <a href="https://dorahacks.io/hackathon/reactive-omni-buildathon/detail?ref=blog.reactive.network"><u>DoraHacks</u></a> page.</p><h1 id="getting-started">Getting Started</h1><p></p><p>Register on<a href="https://dorahacks.io/hackathon/reactive-omni-buildathon?ref=blog.reactive.network"> <u>DoraHacks</u></a> and pick a track. When you submit, include a link to your public repository, your deployed contract addresses, a few transaction hashes showing the full loop from origin event to callback, and a demo video under three minutes.</p><p>A few ground rules:</p><ul><li><strong>Every Second Counts</strong> runs on Lasna testnet. The other two tracks can use Reactive mainnet or Lasna.</li><li>Repositories need to be public and open-source by the time you submit.</li><li>Everything should be built during the event. Prior work can come in as a dependency, but not as the submission itself.</li><li>On Base Sepolia, use timestamps rather than block counts for timers, cooldowns, or deadlines. Blocks now arrive every <strong>200ms</strong>, so block-based timers run ten times faster than they used to.</li></ul><p>Testnet REACT is available from<a href="https://dev.reactive.network/reactive-mainnet?ref=blog.reactive.network#get-testnet-react"> <u>Reactive Lasna faucet</u></a>. <a href="https://dev.reactive.network/?ref=blog.reactive.network"><u>Reactive docs</u></a> cover everything from your first contract onward, and the full lists of<a href="https://dev.reactive.network/origins-and-destinations?ref=blog.reactive.network#mainnet-chains"> <u>mainnet</u></a> and<a href="https://dev.reactive.network/origins-and-destinations?ref=blog.reactive.network#testnet-chains"> <u>testnet</u></a> chains show where you can build.</p><p>We built Omni so reactive contracts could keep up with the chains they watch. Now it's your turn to show us what they can do in a second. Good luck, and make every second count!</p><hr><h1 id="about-reactive-network">About Reactive Network</h1><p>Reactive Network is an EVM automation layer built around reactive contracts — event-driven smart contracts for cross-chain execution. It runs on CometBFT consensus, providing deterministic finality with roughly one-second block times while maintaining full EVM compatibility. Reactive contracts subscribe to event logs across EVM chains and execute Solidity logic automatically when matching events occur, issuing cross-chain callback transactions when their conditions are met.</p><p><a href="https://reactive.network/?ref=blog.reactive.network"><u>Website</u></a> | <a href="https://blog.reactive.network/"><u>Blog</u></a> | <a href="https://x.com/0xreactive?ref=blog.reactive.network"><u>X</u></a> | <a href="https://t.me/Reactive_Network?ref=blog.reactive.network"><u>Telegram</u></a> | <a href="https://discord.com/invite/SaZAfkgZhj?ref=blog.reactive.network"><u>Discord</u></a> | <a href="https://dev.reactive.network/?ref=blog.reactive.network"><u>Docs</u></a></p><p><strong>Build once — react everywhere!</strong></p>
+        </section>
+
+    </article>
+
+
+</main>
+
+
+            <section class="gh-container is-grid is-rail gh-outer">
+                <div class="gh-container-inner gh-inner">
+                    <h2 class="gh-container-title">Read more</h2>
+                    <div class="gh-feed">
+                            <article class="gh-card post">
+    <a class="gh-card-link" href="/reactive-mcp-live-diagnosis-for-reactive-contracts/">
+            <figure class="gh-card-image">
+                <img
+                    srcset="/content/images/size/w160/format/webp/2026/11/Reactive_MCP.jpg 160w,
+                            /content/images/size/w320/format/webp/2026/11/Reactive_MCP.jpg 320w,
+                            /content/images/size/w600/format/webp/2026/11/Reactive_MCP.jpg 600w,
+                            /content/images/size/w960/format/webp/2026/11/Reactive_MCP.jpg 960w,
+                            /content/images/size/w1200/format/webp/2026/11/Reactive_MCP.jpg 1200w,
+                            /content/images/size/w2000/format/webp/2026/11/Reactive_MCP.jpg 2000w"
+                    sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, (max-width: 1199px) 33vw, 25vw"
+                    src="/content/images/size/w600/2026/11/Reactive_MCP.jpg"
+                    alt="Reactive MCP: Live Diagnosis for Reactive Contracts"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">Reactive MCP: Live Diagnosis for Reactive Contracts</h3>
+                    <p class="gh-card-excerpt is-body">Today we&#39;re releasing Reactive MCP, a server that lets your AI agent answer questions from live chain data. Point Claude, Cursor, VS Code, or ChatGPT at https://mcp.rnk.dev/mcp, paste a contract address, and ask why it didn&#39;t react. The agent pulls subscriptions, balances,</p>
+            <footer class="gh-card-meta">
+<!--
+             -->                    <time class="gh-card-date" datetime="2026-11-17">11/17/2026, 02:19:18 PM</time>
+                <!--
+         --></footer>
+        </div>
+    </a>
+</article>                            <article class="gh-card post">
+    <a class="gh-card-link" href="/reactive-circuit-incentive-program-for-working-integrations/">
+            <figure class="gh-card-image">
+                <img
+                    srcset="/content/images/size/w160/format/webp/2026/10/Reactive-Circuit.png 160w,
+                            /content/images/size/w320/format/webp/2026/10/Reactive-Circuit.png 320w,
+                            /content/images/size/w600/format/webp/2026/10/Reactive-Circuit.png 600w,
+                            /content/images/size/w960/format/webp/2026/10/Reactive-Circuit.png 960w,
+                            /content/images/size/w1200/format/webp/2026/10/Reactive-Circuit.png 1200w,
+                            /content/images/size/w2000/format/webp/2026/10/Reactive-Circuit.png 2000w"
+                    sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, (max-width: 1199px) 33vw, 25vw"
+                    src="/content/images/size/w600/2026/10/Reactive-Circuit.png"
+                    alt="Reactive Circuit: Incentive Program For Working Integrations"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">Reactive Circuit: Incentive Program For Working Integrations</h3>
+                    <p class="gh-card-excerpt is-body">Over the past two years we have run a hackathon, a mainnet build campaign, and three bounty sprints. Judging all of them taught us what a good reactive integration looks like: it fits the project it sits in, it beats the alternatives a team could have reached for, and it</p>
+            <footer class="gh-card-meta">
+<!--
+             -->                    <time class="gh-card-date" datetime="2026-10-29">10/29/2026, 04:29:55 PM</time>
+                <!--
+         --></footer>
+        </div>
+    </a>
+</article>                            <article class="gh-card post">
+    <a class="gh-card-link" href="/reactive-mainnet-migration-complete/">
+            <figure class="gh-card-image">
+                <img
+                    srcset="/content/images/size/w160/format/webp/2026/10/Migration-Complete.jpg 160w,
+                            /content/images/size/w320/format/webp/2026/10/Migration-Complete.jpg 320w,
+                            /content/images/size/w600/format/webp/2026/10/Migration-Complete.jpg 600w,
+                            /content/images/size/w960/format/webp/2026/10/Migration-Complete.jpg 960w,
+                            /content/images/size/w1200/format/webp/2026/10/Migration-Complete.jpg 1200w,
+                            /content/images/size/w2000/format/webp/2026/10/Migration-Complete.jpg 2000w"
+                    sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, (max-width: 1199px) 33vw, 25vw"
+                    src="/content/images/size/w600/2026/10/Migration-Complete.jpg"
+                    alt="Reactive Mainnet: Migration Complete"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">Reactive Mainnet: Migration Complete</h3>
+                    <p class="gh-card-excerpt is-body">Migration is complete. Reactive Mainnet is now running on the Omni fork.
+
+
+What&#39;s Different
+
+
+
+Mainnet gets the same upgrade Lasna got on October 7th. The biggest change is that the RVM is gone. Reactive contracts now deploy once, to a single environment, as standard Solidity targeting version 0.</p>
+            <footer class="gh-card-meta">
+<!--
+             -->                    <time class="gh-card-date" datetime="2026-10-28">10/28/2026, 03:52:39 PM</time>
+                <!--
+         --></footer>
+        </div>
+    </a>
+</article>                            <article class="gh-card post">
+    <a class="gh-card-link" href="/reactive-delegation/">
+            <figure class="gh-card-image">
+                <img
+                    srcset="/content/images/size/w160/format/webp/2026/10/delegation-main.jpg 160w,
+                            /content/images/size/w320/format/webp/2026/10/delegation-main.jpg 320w,
+                            /content/images/size/w600/format/webp/2026/10/delegation-main.jpg 600w,
+                            /content/images/size/w960/format/webp/2026/10/delegation-main.jpg 960w,
+                            /content/images/size/w1200/format/webp/2026/10/delegation-main.jpg 1200w,
+                            /content/images/size/w2000/format/webp/2026/10/delegation-main.jpg 2000w"
+                    sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, (max-width: 1199px) 33vw, 25vw"
+                    src="/content/images/size/w600/2026/10/delegation-main.jpg"
+                    alt="Reactive Delegation"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">Reactive Delegation</h3>
+                    <p class="gh-card-excerpt is-body">A blockchain is only as trustworthy as the people keeping it running. With Reactive Network’s move to CometBFT consensus, that job falls to validators and the REACT holders who back them.
+
+Delegation is how any REACT holder can take part. You don’t need to run a node: back</p>
+            <footer class="gh-card-meta">
+<!--
+             -->                    <time class="gh-card-date" datetime="2026-10-27">10/27/2026, 03:59:22 PM</time>
+                <!--
+         --></footer>
+        </div>
+    </a>
+</article>                            <article class="gh-card post">
+    <a class="gh-card-link" href="/reactive-network-towards-the-new-mainnet/">
+            <figure class="gh-card-image">
+                <img
+                    srcset="/content/images/size/w160/format/webp/2026/10/Towards-Mainnet.jpg 160w,
+                            /content/images/size/w320/format/webp/2026/10/Towards-Mainnet.jpg 320w,
+                            /content/images/size/w600/format/webp/2026/10/Towards-Mainnet.jpg 600w,
+                            /content/images/size/w960/format/webp/2026/10/Towards-Mainnet.jpg 960w,
+                            /content/images/size/w1200/format/webp/2026/10/Towards-Mainnet.jpg 1200w,
+                            /content/images/size/w2000/format/webp/2026/10/Towards-Mainnet.jpg 2000w"
+                    sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, (max-width: 1199px) 33vw, 25vw"
+                    src="/content/images/size/w600/2026/10/Towards-Mainnet.jpg"
+                    alt="Reactive Network: Towards the New Mainnet"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">Reactive Network: Towards the New Mainnet</h3>
+                    <p class="gh-card-excerpt is-body">Heads up: Reactive Mainnet goes offline for migration on Wednesday, October 28th, at 12:00 UTC.
+
+
+Why Pause?
+
+
+
+On October 7th, Lasna testnet completed its migration to the Omni fork. Now it&#39;s mainnet&#39;s turn: Reactive Mainnet is leaving the legacy Geth and Prysm stack and moving</p>
+            <footer class="gh-card-meta">
+<!--
+             -->                    <time class="gh-card-date" datetime="2026-10-26">10/26/2026, 03:25:15 PM</time>
+                <!--
+         --></footer>
+        </div>
+    </a>
+</article>                            <article class="gh-card post">
+    <a class="gh-card-link" href="/reactive-staking-season-10/">
+            <figure class="gh-card-image">
+                <img
+                    srcset="/content/images/size/w160/format/webp/2026/10/staking-10.jpg 160w,
+                            /content/images/size/w320/format/webp/2026/10/staking-10.jpg 320w,
+                            /content/images/size/w600/format/webp/2026/10/staking-10.jpg 600w,
+                            /content/images/size/w960/format/webp/2026/10/staking-10.jpg 960w,
+                            /content/images/size/w1200/format/webp/2026/10/staking-10.jpg 1200w,
+                            /content/images/size/w2000/format/webp/2026/10/staking-10.jpg 2000w"
+                    sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, (max-width: 1199px) 33vw, 25vw"
+                    src="/content/images/size/w600/2026/10/staking-10.jpg"
+                    alt="Reactive Staking: Season 10"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">Reactive Staking: Season 10</h3>
+                    <p class="gh-card-excerpt is-body">Reactive Staking Season 9 closes at block 7,196,129 on Wednesday, October 14th, and its one-month pool expires with it. Season 10 picks up on the very next block with a two-week pool that runs until the Omni upgrade goes live on Reactive mainnet on October 28th.</p>
+            <footer class="gh-card-meta">
+<!--
+             -->                    <time class="gh-card-date" datetime="2026-10-13">10/13/2026, 03:17:26 PM</time>
+                <!--
+         --></footer>
+        </div>
+    </a>
+</article>                            <article class="gh-card post">
+    <a class="gh-card-link" href="/reactivexrobinhood/">
+            <figure class="gh-card-image">
+                <img
+                    srcset="/content/images/size/w160/format/webp/2026/09/reactive-robinhood.jpg 160w,
+                            /content/images/size/w320/format/webp/2026/09/reactive-robinhood.jpg 320w,
+                            /content/images/size/w600/format/webp/2026/09/reactive-robinhood.jpg 600w,
+                            /content/images/size/w960/format/webp/2026/09/reactive-robinhood.jpg 960w,
+                            /content/images/size/w1200/format/webp/2026/09/reactive-robinhood.jpg 1200w,
+                            /content/images/size/w2000/format/webp/2026/09/reactive-robinhood.jpg 2000w"
+                    sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, (max-width: 1199px) 33vw, 25vw"
+                    src="/content/images/size/w600/2026/09/reactive-robinhood.jpg"
+                    alt="Reactive x Robinhood: Chain Integration"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">Reactive x Robinhood: Chain Integration</h3>
+                    <p class="gh-card-excerpt is-body">Reactive integrates with Robinhood Chain, an Ethereum Layer-2 built for tokenized real-world assets, as both an origin and a destination chain within Reactive Network. Stock Tokens and the DeFi built around them already trade around the clock. With Reactive, the logic that manages them can run around the</p>
+            <footer class="gh-card-meta">
+<!--
+             -->                    <time class="gh-card-date" datetime="2026-10-12">10/12/2026, 02:58:11 PM</time>
+                <!--
+         --></footer>
+        </div>
+    </a>
+</article>                            <article class="gh-card post">
+    <a class="gh-card-link" href="/lasna-testnet-completes-migration-to-omni-fork/">
+            <figure class="gh-card-image">
+                <img
+                    srcset="/content/images/size/w160/format/webp/2026/10/Wednesday.jpg 160w,
+                            /content/images/size/w320/format/webp/2026/10/Wednesday.jpg 320w,
+                            /content/images/size/w600/format/webp/2026/10/Wednesday.jpg 600w,
+                            /content/images/size/w960/format/webp/2026/10/Wednesday.jpg 960w,
+                            /content/images/size/w1200/format/webp/2026/10/Wednesday.jpg 1200w,
+                            /content/images/size/w2000/format/webp/2026/10/Wednesday.jpg 2000w"
+                    sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, (max-width: 1199px) 33vw, 25vw"
+                    src="/content/images/size/w600/2026/10/Wednesday.jpg"
+                    alt="Lasna Testnet Completes Migration to Omni Fork"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">Lasna Testnet Completes Migration to Omni Fork</h3>
+                    <p class="gh-card-excerpt is-body">Migration is complete. Lasna is now running on the Omni fork.
+
+
+What&#39;s Different
+
+
+
+The biggest change is that the RVM is gone. Reactive contracts now deploy once, to a single environment, as standard Solidity targeting version 0.8.29, and dual deployment is a thing of the past.</p>
+            <footer class="gh-card-meta">
+<!--
+             -->                    <time class="gh-card-date" datetime="2026-10-07">10/07/2026, 02:56:10 PM</time>
+                <!--
+         --></footer>
+        </div>
+    </a>
+</article>                    </div>
+                </div>
+            </section>
+
+    
+    <footer class="gh-footer gh-outer">
+    <div class="gh-footer-inner gh-inner">
+
+        <div class="gh-footer-bar">
+            <div class="gh-footer-brand">
+                <span class="gh-footer-logo is-title">
+                        <img src="https://blog.reactive.network/content/images/2024/04/Reactive_blog_logo.svg" alt="Blog | Reactive">
+                </span>
+                    <p class="gh-footer-tagline">On-chain if-this-then-that for smart contracts</p>
+            </div>
+
+            <nav class="gh-footer-menu">
+                <ul class="nav">
+    <li class="nav-vision"><a href="https://blog.reactive.network/tag/vision/">Vision</a></li>
+    <li class="nav-fundamentals"><a href="https://blog.reactive.network/tag/fundamentals/">Fundamentals</a></li>
+    <li class="nav-developers"><a href="https://blog.reactive.network/tag/developers/">Developers</a></li>
+    <li class="nav-press"><a href="https://blog.reactive.network/tag/press/">Press</a></li>
+</ul>
+
+            </nav>
+        </div>
+
+        <div class="gh-footer-legal">
+            <span class="gh-footer-copyright">
+                Copyright &copy; 2026 Reactive Network. All rights reserved.
+            </span>
+            <span class="gh-footer-credit">
+                Powered by <a href="https://ghost.org/" target="_blank" rel="noopener">Ghost</a>
+            </span>
+        </div>
+
+
+    </div>
+</footer>
+    
+</div>
+
+    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="pswp__bg"></div>
+
+    <div class="pswp__scroll-wrap">
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="/assets/built/source.js?v=c1AJk2LdRM_kWtEr"></script>
+
+
+
+</body>
+</html>

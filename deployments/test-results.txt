@@ -1,0 +1,26 @@
+Compiling 2 files with Solc 0.8.29
+Solc 0.8.29 finished in 171.62ms
+Compiler run successful!
+
+Ran 18 tests for test/RiskGuard.t.sol:RiskGuardTest
+[PASS] testCallbackExpires() (gas: 415640)
+[PASS] testCallbackProxyOnly() (gas: 33639)
+[PASS] testCallbackSenderOnly() (gas: 31745)
+[PASS] testExpiredIgnored() (gas: 69544)
+[PASS] testFutureIgnored() (gas: 69550)
+[PASS] testFuzzThresholds(uint16) (runs: 128, μ: 457652, ~: 496924)
+[PASS] testMalformedLogIgnored() (gas: 65310)
+[PASS] testModelMismatchIgnored() (gas: 47796)
+[PASS] testOutOfOrderCallbackCannotResume() (gas: 876740)
+[PASS] testPauseHoldRecover() (gas: 989425)
+[PASS] testPublisherOnly() (gas: 31079)
+[PASS] testPublisherRejectsExpiredOrLongSignal() (gas: 54686)
+[PASS] testRecipientOwnerAndOneTime() (gas: 54790)
+[PASS] testReplayBothLayers() (gas: 648543)
+[PASS] testSystemOnly() (gas: 43031)
+[PASS] testTopicCountIgnored() (gas: 64021)
+[PASS] testWrongChainIgnored() (gas: 48042)
+[PASS] testWrongOriginIgnored() (gas: 47926)
+Suite result: ok. 18 passed; 0 failed; 0 skipped; finished in 16.60ms (19.06ms CPU time)
+
+Ran 1 test suite in 18.46ms (16.60ms CPU time): 18 tests passed, 0 failed, 0 skipped (18 total tests)

@@ -1,0 +1,37 @@
+{
+  "startedAt": "2026-11-18T09:13:22.081Z",
+  "network": "PUBLIC TESTNET",
+  "wallet": "0x589fb8DB3baf86eadf0A6721090404AD848196B7",
+  "originChain": 84532,
+  "reactiveChain": 5318007,
+  "destinationChain": 84532,
+  "modelId": "0xfb48a5f532432e338fd88274bd52f8f08c30dd54c6464a1910e6f3c210ddff87",
+  "status": "DEPLOYED",
+  "contracts": {
+    "origin": "0x139821e60fE32B4cAB7bD0E18E7dC8F992863190",
+    "reactive": "0x06D6cae8fBB482b3A9381620062a3B31227097c2",
+    "vault": "0x69bF0521645Bf03779f07eC97d3ACb8FFB41377F"
+  },
+  "transactions": [
+    {
+      "label": "deploy-source",
+      "chainId": 84532,
+      "hash": "0xd324cd214f3c4648894ace0d5327b4d96f5821ca7fb2027d7e95468457fafb19"
+    },
+    {
+      "label": "deploy-reactive",
+      "chainId": 5318007,
+      "hash": "0xfbc2fea8aa03c81070974e6ff4a721ffb0f8247fe5a72f6038b423bf7600fb80"
+    },
+    {
+      "label": "deploy-callback",
+      "chainId": 84532,
+      "hash": "0x490ae49a643c8b9dda4f54e3c2b4ad41125fe253010c7abb58c41eadfdd3949c"
+    },
+    {
+      "label": "configure-recipient",
+      "chainId": 5318007,
+      "hash": "0x5cd6d03556d564241dda55afe09aa1f0c6db4f8ffb457e25af54c58684b3fdc7"
+    }
+  ]
+}

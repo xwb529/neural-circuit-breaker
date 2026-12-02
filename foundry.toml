@@ -1,0 +1,13 @@
+[profile.default]
+src = "contracts"
+test = "test"
+out = "out"
+libs = ["vendor"]
+solc_version = "0.8.29"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+remappings = ["@reactive/=vendor/reactive-lib-omni/"]
+
+[fuzz]
+runs = 128
